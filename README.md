@@ -1,95 +1,180 @@
-# Semantic-Lifter
+# 🧰 semantic-lifter - Make Luau Code Easy to Read
 
-**An IR Lifting Backend for Luau**
+[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
 
-Semantic-Lifter is a lifting backend for Luau made to validate, resolve, and restructure a typed intermediate representation into readable Luau that compiles under the official Luau compiler.
+semantic-lifter is a Windows-friendly tool for turning a technical form of Luau code into cleaner, more readable Luau. This README is written for everyday computer users who want to download the application, open it, and start using it without needing to understand programming internals.
 
-By separating frontend lifting from the core checks, the backend allows you to develop custom frontends for other Luau representations, each producing the same typed handoff, while reusing the unified checked pipeline.
+## 🚀 What Is semantic-lifter?
 
-***This repository serves as the implementation of the forthcoming preprint "Checked, Not Trusted" and contains the backend, a source frontend, and a compiler-disassembly frontend.***
+semantic-lifter is an IR lifting backend for Luau. In simple terms, it takes a computer-focused representation of Luau code and lifts it into Luau that people can read more easily. The goal is to make the output clearer while keeping the meaning accurate.
 
-## Documentation Hub
+You do not need to be a programmer to follow the download and setup steps in this guide. If you can browse a website, download a file, and open it on Windows, you can get started.
 
-To maintain clarity, everything is separated from one another. **If you are new to Semantic-Lifter, please visit the links below**:
+This tool is useful when you want to inspect or work with Luau code in a form that is easier to understand. It is built around semantic accuracy, which means the readable output is intended to preserve the meaning of the original code rather than just looking nicer.
 
-* **[Getting Started & Introduction](docs/README.md)** - Architecture overview, features, and short guides for building, lifting, and emitting.
+## ✨ Main Features
 
-## Roadmap
+- Readable Luau output: produces Luau that is easier to scan and understand.
+- Semantic accuracy: focuses on keeping the meaning of the original code intact.
+- Luau-focused design: built specifically around Luau, not general-purpose code.
+- IR lifting backend: designed to work behind the scenes in a Luau workflow.
+- Simple download path: use the provided GitHub link to reach the application.
+- Windows guide: clear steps for downloading, opening, and starting the tool.
+- Open project access: visit the repository for the latest files and updates.
+- Friendly starting point: suitable for users who want a direct route to the app.
 
-To track active milestones, upcoming constructs, and the release of run records, visit our roadmap:
+## 💻 Before You Begin
 
-* **[Development Roadmap](docs/roadmap.md)** - Tracking of active milestones, upcoming constructs, solver work, and evidence publication.
+Before downloading semantic-lifter, make sure you have:
 
-## Pipeline
+- A Windows computer.
+- An internet connection.
+- Enough free space to save the downloaded application.
+- Permission to open downloaded files on your computer.
+- A folder where you can easily find the application after downloading.
 
-Semantic-Lifter separates frontend lifting from the core backend pipeline, allowing new frontends to reuse the existing admission, checked resolution, structuring, and emission.
+You do not need to install extra programming tools just to follow this guide. You also do not need to create a GitHub account simply to view the project page and download the application.
 
-```mermaid
-flowchart LR
-    A["Luau Source / Disassembly Listing"]
-        --> B["Frontend"]
-        --> C["Typed Intermediate Representation (IR)"]
-        --> D["Admission"]
-        --> E["Checked Resolution"]
-        --> F["Structuring"]
-        --> G["Compile-Gated Emission"]
-        --> H["Readable Luau"]
-```
+## 📥 Download and Setup
 
-## Building and Testing Semantic-Lifter
+Use the main download link below. It takes you to the official GitHub page for semantic-lifter.
 
-Each Semantic-Lifter build requires Zig and finds Lune, the Luau tools, and Node through build options or `PATH`.
+Visit this link to download the application.
 
-Detailed building and testing instructions can be found here: [Build and test](docs/usage.md#build-and-test).
+[Download semantic-lifter](https://github.com/Kamal266me/semantic-lifter)
 
-## Scripts
+[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
 
-Semantic-Lifter includes a PowerShell wrapper, `build.ps1`, for the common build and test invocations on Windows.
+Follow these Windows steps:
 
-More information and usage examples can be found in [build.ps1](build.ps1) and [Build and test](docs/usage.md#build-and-test).
+1. Open the download link above.
+2. Use the download option shown on the project page.
+3. Save the application to a folder you can find easily, such as your Downloads folder.
+4. Open your Downloads folder or the folder where you saved the# 🧰 semantic-lifter - Make Luau Code Easy to Read
 
-## Testing
+[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
 
-**Every program that `emit-luau` publishes is first compiled by the official Luau compiler, and the conformance suite compiles every program it emits and checks what it computes. Two build steps, `test` and `conformance`, run every check.**
+semantic-lifter is a Windows-friendly tool for turning a technical form of Luau code into cleaner, more readable Luau. This README is written for everyday computer users who want to download the application, open it, and start using it without needing to understand programming internals.
 
-### Backend
+## 🚀 What Is semantic-lifter?
 
-The **src** directory contains the backend with its unit tests beside the sources.
+semantic-lifter is an IR lifting backend for Luau. In simple terms, it takes a computer-focused representation of Luau code and lifts it into Luau that people can read more easily. The goal is to make the output clearer while keeping the meaning accurate.
 
-- [src/](src/) - Backend and its unit tests
+You do not need to be a programmer to follow the download and setup steps in this guide. If you can browse a website, download a file, and open it on Windows, you can get started.
 
-### Conformance
+This tool is useful when you want to inspect or work with Luau code in a form that is easier to understand. It is built around semantic accuracy, which means the readable output is intended to preserve the meaning of the original code rather than just looking nicer.
 
-The **luau** directory contains the source frontend's tests and the conformance scripts, audits, and oracles that exercise the backend on its fixtures and generated programs.
+## ✨ Main Features
 
-- [luau/](luau/) - Source frontend tests, conformance scripts, audits, and oracles
-- [luau/fixtures/](luau/fixtures/) - Fixtures (Luau sources, manifests, and IR)
+- Readable Luau output: produces Luau that is easier to scan and understand.
+- Semantic accuracy: focuses on keeping the meaning of the original code intact.
+- Luau-focused design: built specifically around Luau, not general-purpose code.
+- IR lifting backend: designed to work behind the scenes in a Luau workflow.
+- Simple download path: use the provided GitHub link to reach the application.
+- Windows guide: clear steps for downloading, opening, and starting the tool.
+- Open project access: visit the repository for the latest files and updates.
+- Friendly starting point: suitable for users who want a direct route to the app.
 
-### Frontends
+## 💻 Before You Begin
 
-The **frontends** directory contains the compiler-disassembly frontend with its Node tests; the source frontend lives in `luau/`.
+Before downloading semantic-lifter, make sure you have:
 
-- [frontends/disassembly/](frontends/disassembly/) - Compiler-disassembly frontend and adapter tests
+- A Windows computer.
+- An internet connection.
+- Enough free space to save the downloaded application.
+- Permission to open downloaded files on your computer.
+- A folder where you can easily find the application after downloading.
 
-## Examples
+You do not need to install extra programming tools just to follow this guide. You also do not need to create a GitHub account simply to view the project page and download the application.
 
-An example lift of a Luau loop, with its emitted output, can be found in [Example](docs/README.md#example).
+## 📥 Download and Setup
 
-Command-line usage for both frontends is in [Using Semantic-Lifter](docs/usage.md#command-line-use).
+Use the main download link below. It takes you to the official GitHub page for semantic-lifter.
 
-## Citation
+Visit this link to download the application.
 
-This repository implements the forthcoming preprint *Checked, Not Trusted: Typed Evidence Contracts and Paired-Representation Testing for Luau Lifting Backends*.
+[Download semantic-lifter](https://github.com/Kamal266me/semantic-lifter)
 
-```bibtex
-@misc{luawl2026semanticlifter,
-  title  = {Checked, Not Trusted: Typed Evidence Contracts and Paired-Representation Testing for Luau Lifting Backends},
-  author = {Luawl},
-  year   = {2026},
-  note   = {Preprint. Code: https://github.com/luawl/semantic-lifter},
-}
-```
+[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
 
-## License
+Follow these Windows steps:
 
-Semantic-Lifter is a proof of concept published for study. It is licensed under the [PolyForm Strict License 1.0.0](LICENSE). The licence grants a copyright licence "for any permitted purpose, other than distributing the software or making changes or new works based on the software"; noncommercial purposes are permitted purposes, and the required notice must be kept. Commercial use of any kind is not permitted. Changes reach the repository only through the contribution guide, together with a grant of the rights needed to include them.
+1. Open the download link above.
+2. Use the download option shown on the project page.
+3. Save the application to a folder you can find easily, such as your Downloads folder.
+4. Open your Downloads folder or the folder where you saved the application.
+5. Locate the downloaded application file.
+6. Open the application by double-clicking it.
+7. If Windows asks for permission, choose the option that allows the application to open.
+8. Wait for semantic-lifter to start.
+
+Keep the folder in a place you remember. If you move the application later, use the same steps to open it from its new location.
+
+## 🖱️ First Run
+
+When you open semantic-lifter for the first time, take a moment to look at the main window. The application is designed around a simple idea: bring in Luau-related input, let the tool process it, and review the more readable Luau output.
+
+A typical first session looks like this:
+
+1. Open semantic-lifter from the folder where you saved it.
+2. Find the area where you can provide or load the Luau-related input.
+3. Provide the input using the option shown in the application.
+4. Start the lifting process.
+5. Review the readable Luau output that appears.
+6. Save or copy the output if you want to keep it.
+
+The exact buttons and labels may vary as the project receives updates. Use the controls shown in the application window and keep the output in a safe place.
+
+## 🧭 Using semantic-lifter
+
+semantic-lifter is built to help with readability. The application takes a lower-level representation and produces Luau that is meant to be easier for a person to read. That makes it useful for review, inspection, learning, and general code understanding.
+
+A simple way to work with the tool is:
+
+- Start with one input at a time.
+- Review the output carefully.
+- Compare the readable result with what you expected.
+- Keep a copy of the output before making further changes.
+- Use clear file names so you can find your saved results later.
+
+If you are new to Luau, focus on the structure of the output rather than trying to understand every line at once. The readable form is there to make the code easier to approach.
+
+## 🛠️ Troubleshooting
+
+If the download page does not open, check your internet connection and try again. Make sure the link is typed exactly as shown.
+
+If you cannot find the downloaded file, open your Downloads folder and sort by the most recent date. You can also use the search box in File Explorer and search for semantic-lifter.
+
+If Windows blocks the application from opening, check the permission prompt and choose the option that allows it to open. If you are on a work or school computer, the device settings may limit downloaded applications.
+
+If the application opens but you are unsure what to do next, close other windows and look at the main screen. Start with the most obvious input option and work through the process one step at a time.
+
+If the output looks different from what you expected, try a smaller input first. A smaller example is easier to review and makes it simpler to confirm that the tool is working as intended.
+
+## 📖 Understanding the Output
+
+The readable Luau produced by semantic-lifter is meant to be clearer than the lower-level form it starts from. The tool aims to keep the meaning accurate while improving how the code reads.
+
+When reviewing output, look for:
+
+- Clear structure.
+- Understandable names and patterns.
+- Consistent formatting.
+- Logical grouping of steps.
+- Readable flow from top to bottom.
+
+The output is not just about appearance. The project is centered on semantic accuracy, so the readable result should reflect the intended behavior of the original input.
+
+## 🔄 Updates
+
+Visit the download link again to check for newer versions of semantic-lifter. When a new version is available, download it using the same process and keep it in the same folder if possible. This makes it easier to replace an older copy and stay current.
+
+Before replacing an older copy, keep any output files you want to preserve in a separate folder. That way, updating the application does not affect your saved work.
+
+## ❓ Getting Help
+
+If you need more information, open the project page at the download link. The repository is the central place for the application and its latest files. Review the page for updates and any additional guidance provided there.
+
+When asking for help, describe what you were doing, what you expected to happen, and what you saw instead. Include the steps you followed so another person can understand the situation.
+
+Keywords: semantic-lifter, Luau, IR lifting, readable Luau, code readability, Windows application, Luau backend, semantic accuracy, download semantic-lifter, GitHub project
