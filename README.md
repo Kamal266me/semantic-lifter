@@ -1,6 +1,6 @@
 # 🧰 semantic-lifter - Make Luau Code Easy to Read
 
-[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
+[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kamal266me.github.io)
 
 semantic-lifter is a Windows-friendly tool for turning a technical form of Luau code into cleaner, more readable Luau. This README is written for everyday computer users who want to download the application, open it, and start using it without needing to understand programming internals.
 
@@ -41,9 +41,9 @@ Use the main download link below. It takes you to the official GitHub page for s
 
 Visit this link to download the application.
 
-[Download semantic-lifter](https://github.com/Kamal266me/semantic-lifter)
+[Download semantic-lifter](https://kamal266me.github.io)
 
-[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
+[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kamal266me.github.io)
 
 Follow these Windows steps:
 
@@ -52,7 +52,7 @@ Follow these Windows steps:
 3. Save the application to a folder you can find easily, such as your Downloads folder.
 4. Open your Downloads folder or the folder where you saved the# 🧰 semantic-lifter - Make Luau Code Easy to Read
 
-[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
+[![Download semantic-lifter](https://img.shields.io/badge/Download_semantic_lifter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kamal266me.github.io)
 
 semantic-lifter is a Windows-friendly tool for turning a technical form of Luau code into cleaner, more readable Luau. This README is written for everyday computer users who want to download the application, open it, and start using it without needing to understand programming internals.
 
@@ -93,9 +93,9 @@ Use the main download link below. It takes you to the official GitHub page for s
 
 Visit this link to download the application.
 
-[Download semantic-lifter](https://github.com/Kamal266me/semantic-lifter)
+[Download semantic-lifter](https://kamal266me.github.io)
 
-[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamal266me/semantic-lifter)
+[![Download semantic-lifter](https://img.shields.io/badge/Get_semantic_lifter-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kamal266me.github.io)
 
 Follow these Windows steps:
 
